@@ -1,0 +1,33 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtualenvs
+.venv/
+venv/
+env/
+
+# Environment files
+.env
+.env.local
+
+# Editor / OS files
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Data and generated artifacts
+data/
+reports/
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+
+# Packaging
+build/
+dist/
+*.egg-info/
